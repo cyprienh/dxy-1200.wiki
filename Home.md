@@ -60,7 +60,7 @@ python2 -m ensurepip --upgrade --user
 You should now have access to the `pip2` command.
 Now run the following command to install Chiplotle: 
 ```
-python2 -m pip install chiplotle
+python2 -m pip install chiplotle --user
 ```
 
 You now have installed chiplotle on your computer ! Only thing left to do is configure it and have fun!
