@@ -64,7 +64,12 @@ python2 -m pip install chiplotle --user
 ```
 
 You now have installed chiplotle on your computer ! Only thing left to do is configure it and have fun!
-The installation should have created a ".chiplotle" folder on your home directory. To access it, copy the following command into your terminal:  
+You need to run Chiplotle once for it to create the ".chiplotle" folder on your home directory. To do so, run the next command:
+```
+python2 -m chiplotle
+```
+
+To access the folder, copy the following command into your terminal:  
 ```
 cd ~/.chiplotle/
 ```
@@ -90,7 +95,7 @@ Where `/dev/tty.usbserial-xxxxx` is the port you copied earlier. Leave everythin
 You're now ready to use Chiplotle!
 To do so, simply type the following in your terminal:
 ```
-chiplotle
+python2 -m chiplotle
 ```
 
 You should be welcomed with a message that looks like that if everything went well:
