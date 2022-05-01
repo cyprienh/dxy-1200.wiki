@@ -1,6 +1,6 @@
 # How to connect a Roland DXY-1200 plotter to a modern Mac
 ## Introduction
-We will use the [chiplotle](http://sites.music.columbia.edu/cmc/chiplotle/) Python library to control the plotter. I am currently working on porting it to Python 3 but for now we will have to use the Python 2 version. I'll explain how to install such an old version of python in the software section.
+We will use the [Chiplotle](http://sites.music.columbia.edu/cmc/chiplotle/) Python library to control the plotter. I am currently working on porting it to Python 3 but for now we will have to use the Python 2 version. I'll explain how to install such an old version of python in the software section.
 ## Hardware
 You will need to find/buy a DB-9 to USB dongle (plenty of them are on Amazon, any should do). You will also need to build an adapter from the DB-25 port to the DB-9 of the dongle since the ones you will find in shops/online don't work with this plotter (I tried).
 The website for chiplotle has a [great guide](http://sites.music.columbia.edu/cmc/chiplotle/manual/_static/SerialPlotterCable_Chiplotle.pdf) on how to make one, you'll have to find a DB-9 female port and a DB-25 male port and do the connections as follows:
