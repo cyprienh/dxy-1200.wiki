@@ -46,8 +46,9 @@ python2 -V
 It should give you `Python 2.7.18` and if it does, everything went well.
 
 >If you later wish to uninstall Python 2, just type the command: 
->
->`brew uninstall python@2`
+>```
+>brew uninstall python@2
+>```
 
 ### Chiplotle
 Once all of this is done, you've done the hard part!
