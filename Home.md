@@ -90,7 +90,7 @@ Find the line that says `serial_port_to_plotter_map` and update it so that it sa
 serial_port_to_plotter_map = {'/dev/tty.usbserial-xxxxx' : 'DXY-1300'}
 ```
 
-Where `/dev/tty.usbserial-xxxxx` is the port you copied earlier. Leave everything else as is, save and exit by pressing "Control" and "X" and by then typing "Y" to confirm.
+Where `/dev/tty.usbserial-xxxxx` is the port you copied earlier. Leave everything else as is, save and exit by pressing "Control" and "X" and by then typing "Y" and then "Enter" to confirm.
 
 You're now ready to use Chiplotle!
 To do so, simply type the following in your terminal:
