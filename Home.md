@@ -54,13 +54,13 @@ It should give you `Python 2.7.18` and if it does, everything went well.
 Once all of this is done, you've done the hard part!
 Now you simply have to install Chiplotle using the pip packet manager. To install pip simply run the command: 
 ```
-python2 -m ensurepip --upgrade
+python2 -m ensurepip --upgrade --user
 ```
 
 You should now have access to the `pip2` command.
 Now run the following command to install Chiplotle: 
 ```
-pip2 install chiplotle
+python2 -m pip install chiplotle
 ```
 
 You now have installed chiplotle on your computer ! Only thing left to do is configure it and have fun!
